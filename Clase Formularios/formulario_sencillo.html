@@ -1,0 +1,79 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Ejemplo Tabla Avanzadas.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Practicamos como hacer tablas Avanzadas.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+</head>
+
+<body>
+  <header>
+    <!--Titulo Cuerpo-->
+    <h1>Formularios.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+  </header>
+<main>
+  <h1>Formulario Sencillo</h1>
+  <form action="/registrar-cliente/" name="Registro" method="get" autocomplete="off" enctype="multipart/form-data">
+  <p>
+    Nombre
+    <input type="text" name="nombre" placeholder="Franco"><br/>
+  </p>
+  <p> 
+    Apellido
+    <input type="text" name="apellido" placeholder="Sillitto"><br/>
+  </p>
+  <p>
+    Pais
+    <input type="text" name="pais" placeholder="Argentina"><br/>
+  </p>
+  <p>
+    Indica tu mail
+    <input type="email" name="email">
+  </p>
+  <p>
+    Edad
+    <input type="number" name="edad" min="0" max="100">
+  </p>
+  <p>
+    Contraseña
+    <input type="password" name="contraseña">
+  </p>
+  <p>
+    Indica tu pagina web
+    <input type="url" name="url">
+  </p>
+  <p>
+    Adjunta tu Foto
+    <input type="file" name="file">
+  </p>
+
+    <button>Enviar</button>
+    <input type="reset" value="Borrar Formulario">
+  </form>
+</main>
+
+</body>
+
+</html>

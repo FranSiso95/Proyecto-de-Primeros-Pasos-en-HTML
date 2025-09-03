@@ -1,0 +1,94 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Proyecto Final HTML.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Proyecto Final HTML.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+</head>
+
+<body>
+  <header>
+    <img src="img/664c5634a1dfc7c6526459ec_Conquer-Blocks-logo.avif" alt="Aqui esta el logotipo.">
+    <h1>Proyecto Final HTML.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+        <nav>
+          <ol>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="quienes-somos.html">Quienes Somos</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ol>
+    </nav>  
+    <hr/>      
+  </header> 
+
+  <main>
+    <h1>Registro</h1><fieldset>
+    <form action="/registrar-cliente/" name="Registro" method="post" autocomplete="off" enctype="multipart/form-data">
+      
+  <p>
+    <label for="nombre">Nombre Completo:</label><br/>
+    <input type="text" name="nombre" placeholder="Juan Perez" id="nombre" required>
+  </p>
+  <p>
+    <label for="date">Fecha de Nacimiento:</label><br/>
+    <input type="date" name="date" id="date" required>
+  </p>  
+  <p>
+    <label for="email">Indica tu e-mail:</label><br/>
+    <input type="email" name="email" id="email" required>
+  </p>
+  <p>
+    <label for="Direccion">Direccion:</label><br/>
+    <input type="text" name="Direccion" id="Direccion">
+  </p> 
+  <p>
+    <label for="url">Pagina Web:</label><br/>
+    <input type="url" name="url" id="url">
+  </p>  
+  <p>
+    <label for="file">Adjunta tu Foto</label><br/>
+    <input type="file" name="file" id="file" required>
+  </p>
+  <p>
+    <label for="bio">Biografia:</label><br/>
+    <textarea name="bio" id="bio" cols="30" rows="5"></textarea>
+  </p>
+
+    <button>Enviar</button>
+    <button type="reset">Borrar Formulario</button>
+  </form></fieldset>
+
+  </main>
+
+<footer><hr>
+Conquer Blocks Copyright © 2025<br/>
+Todos los derechos reservados. Para más información, consulta nuestro [<a href="Pagina-legales.html">Aviso Legales</a>]"
+</footer>
+
+</body>
+
+</html>

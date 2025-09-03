@@ -1,0 +1,92 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Ejemplo Tabla Avanzadas.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Practicamos como hacer tablas Avanzadas.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+</head>
+
+<body>
+  <header>
+    <!--Titulo Cuerpo-->
+    <h1>Tarea 12,4.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+  </header>
+<main>
+  <h1>Informacion sobre el producto.</h1>
+    <form action="#" name="registro" method="post" enctype="multipart/form-data" >
+    <fieldset><legend>Datos Basicos</legend>
+
+        <p><label for="articulo">Nombre:</label><br/>
+          <input type="text" name="articulo" id="articulo" size="60">
+        </p>
+
+        <p><label for="descripcion">Descripcion:</label><br/>
+          <textarea name="descripcion" id="descripcion" rows="7" cols="60" ></textarea>
+        </p>
+        <p><label for="foto">Foto:</label>
+          <input type="file" name="foto" id="foto">
+        </p>
+    </fieldset> 
+    <fieldset><legend>Datos Economicos</legend>
+
+        <p><label for="precio">Precio:</label><br/>
+          <input type="text" name="precio" id="precio"> $       
+
+        <label for="box">Impuestos:</label>
+        <select name="box" id="box" required>
+          <option value="">-</option>
+          <option value="4">4%</option>
+          <option value="7">7%</option>
+          <option value="16">16%</option>
+          <option value="25">25%</option>
+        </select>
+        </p>
+
+    <div>
+      <p>Promocion</p>
+      <p>
+        <input type="radio" name="promocion" value="ninguno" id="ninguno" checked> 
+        <label for="ninguno">Niguno</label> 
+      </p>
+      <p>
+        <input type="radio" name="promocion" value="Transporte" id="Transporte">
+        <label for="Transporte">Transporte Gratuito</label>
+      </p>
+      <p>
+        <input type="radio" name="promocion" value="Descuento" id="Descuento">
+        <label for="Descuento">Descuento 5%</label>
+      </p>        
+    </div>
+    </fieldset>
+  
+
+  <button>Enviar</button>
+    <input type="reset" value="Borrar Formulario">
+  </form>
+</main>
+
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Ejemplo Tabla Avanzadas.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Practicamos como hacer tablas Avanzadas.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+</head>
+
+<body>
+  <header>
+    <!--Titulo Cuerpo-->
+    <h1>Tarea 12,3.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+  </header>
+<main>
+  <h1>Rellena tu CV</h1>
+    <form action="#" name="registro" method="get">
+    <fieldset><legend>Datos Personales</legend>
+
+        <p><label for="provincia">Provincia:</label> <br/>
+        <select name="provincia" id="provincia">
+          <option value="">-selecciona-</option>
+          <option value="cordoba">Cordoba</option>
+          <option value="buenos aires">Buenos Aires</option>
+          <option value="mendoza">Mendoza</option>
+          <option value="corrientes">Corrientes</option>
+          <option value="chaco">Chaco</option>
+          <option value="jujuy">Jujuy</option>
+        </select></p>
+
+        <p><label for="day">Fecha de Nacimiento:</label> <br/>
+        <input type="number" name="day" id="day" min="1" max="31">
+        de 
+        <select name="mes" id="mes">
+          <option value="Enero">Enero</option>
+          <option value="Febrero">Febrero</option>
+          <option value="Marzo">Marzo</option>
+          <option value="Abril">Abril</option>
+          <option value="Mayo">Mayo</option>
+          <option value="Junio">Junio</option>
+          <option value="Julio">Julio</option>
+          <option value="Agosto">Agosto</option>
+          <option value="Septiembre">Septiembre</option>
+          <option value="Octubre">Octubre</option>
+          <option value="Noviembre">Noviembre</option>
+          <option value="Diciembre">Diciembre</option>
+        </select>
+        de
+        <input type="number" name="day" id="day" min="1900" max="9999">
+        </p>
+
+        <p><label for="box">Temas de interes:</label> <br/>
+        <select name="box" id="box" multiple size="5">
+          <option value="Administracion">Administracion de base de datos</option>
+          <option value="Analisis">Analisis y programacion</option>
+          <option value="Arquitectura">Arquitectura</option>
+          <option value="Calidad">Calidad</option>
+          <option value="Business">ERP, CRM, Business Intelligence</option>
+          <option value="Maestro">Maestro Mayor de obra</option>
+          <option value="Odontologo">Odontologo</option>
+          <option value="Oftalmologo">Oftalmologo</option>
+          <option value="">Contador</option>
+          <option value="Martillero">Martillero publico</option>
+
+        </select>
+
+  </fieldset> 
+
+  <button>Enviar</button>
+    <input type="reset" value="Borrar Formulario">
+  </form>
+</main>
+
+</body>
+
+</html>

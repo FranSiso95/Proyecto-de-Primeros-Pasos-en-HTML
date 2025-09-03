@@ -1,0 +1,80 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Ejemplo Etiquetas Interectivas.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Practicamos como hacer Etiquetas Interectivas.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
+    integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8="
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.ckeditor.com/ckeditor5/46.0.2/ckeditor5.css" />
+
+
+
+</head>
+
+<body>
+  <header>
+    <!--Titulo Cuerpo-->
+    <h1>Clase 15 - Etiquetas Interectivas.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+  </header>
+
+
+<main>
+  <h1>Ejemplo de Elemento CkEditor.</h1>
+<p>Descripcion:</p>
+<textarea name="descripcion" id="descripcion" cols="30" rows="10"></textarea>
+
+<main>
+
+</main>
+
+<script src="https://cdn.ckeditor.com/ckeditor5/46.0.2/ckeditor5.umd.js"></script>
+<script>
+			const {
+				ClassicEditor,
+				Essentials,
+				Bold,
+				Italic,
+				Font,
+				Paragraph
+			} = CKEDITOR;
+
+			ClassicEditor
+				.create( document.querySelector( 'descripcion' ), {
+					licenseKey: '<YOUR_LICENSE_KEY>',
+					plugins: [ Essentials, Bold, Italic, Font, Paragraph ],
+					toolbar: [
+						'undo', 'redo', '|', 'bold', 'italic', '|',
+						'fontSize', 'fontFamily', 'fontColor', 'fontBackgroundColor'
+					]
+				} )
+				.then( /* ... */ )
+				.catch( /* ... */ );
+		</script>
+</body>
+</html>

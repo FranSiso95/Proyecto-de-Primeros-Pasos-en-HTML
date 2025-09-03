@@ -1,0 +1,70 @@
+<!--Inicio del codigo fuente-->
+<!doctype html>
+<!--Indicamos el idioma-->
+<html lang="es">
+
+<head>
+  <!--Codificacion-->
+  <meta charset="utf-8">
+
+  <!--Configuracion de visualizacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Titulo navegador y buscadores-->
+  <title>Ejemplo Etiquetas Interectivas.</title>
+
+  <!--Descripcion para los buscadores-->
+  <meta name="description" content="Practicamos como hacer Etiquetas Interectivas.">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+   
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+</head>
+
+<body>
+  <header>
+    <!--Titulo Cuerpo-->
+    <h1>Clase 15 - Etiquetas Interectivas.</h1>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+  </header>
+
+
+<main>
+  <h1>Ejemplo de atributo Popover.</h1>
+  <p>
+    <button popovertarget="popover1" popovertargetaction="toggle">Cambio de estado del Popover.</button>
+    <button popovertarget="popover2" popovertargetaction="toggle">Cambio de estado del Popover.</button>
+  </p>
+
+  <div id="popover1" popover>
+    <section>
+      <h2>Texto 1</h2>
+        <p>Y, viéndole don Quijote de aquella manera, con muestras de tanta tristeza, 
+        le dijo: Sábete, Sancho, que no es un hombre más que otro si no hace más que otro. 
+        Todas estas borrascas que nos suceden son señales de que presto ha de serenar el 
+        tiempo y han de sucedernos bien las cosas; porque no es posible que el mal ni el bien sean durables,
+        y de aquí se sigue que, habiendo durado mucho el mal, el bien está ya cerca. Así que,
+        no debes congojarte por las desgracias que a mí me suceden, pues a ti no te cabe...</p> 
+      </section>
+    <button popovertarget="popover1" popovertargetaction="toggle">Cerrar.</button>
+  </div>
+
+  <div id="popover2" popover>
+    <section>
+      <ul>
+        <li><p>HTML, siglas de Hypertext Markup Language.</p></li>
+        <li><p>CSS, siglas de Cascading Style Sheets.</p></li>
+        <li><p>JS, siglas de JavaScript.</p></li>
+      </ul>
+    </section>
+    <button popovertarget="popover2" popovertargetaction="toggle">Cerrar.</button>
+  </div>
+</main>
+</body>
+</html>
